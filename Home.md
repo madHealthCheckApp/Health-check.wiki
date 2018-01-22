@@ -1,4 +1,4 @@
-<!-- Inhaltsverzeichnis -->
+![](C:\Users\Rapha\Pictures\testpicture)<!-- Inhaltsverzeichnis -->
  
  
 <h2>Inhaltsverzeichnis</h2>
