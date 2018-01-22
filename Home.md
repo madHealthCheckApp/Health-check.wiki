@@ -1,5 +1,3 @@
-![](C:\Users\Rapha\Pictures\testpicture)
-
 <!-- Inhaltsverzeichnis -->
  
  
